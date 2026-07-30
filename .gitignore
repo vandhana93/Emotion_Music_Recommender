@@ -1,0 +1,4 @@
+notebooks/train/
+notebooks/test/
+__pycache__/
+*.pyc
